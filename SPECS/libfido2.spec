@@ -1,7 +1,7 @@
 Name:           libfido2
 
 Version:        1.13.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        FIDO2 library
 
 License:        BSD
@@ -91,6 +91,9 @@ find %{buildroot} -type f -name "*.a" -delete -print
 
 
 %changelog
+* Wed Nov 08 2023 Dmitry Belyavskiy <dbelyavs@redhat.com> - 1.13.0-2
+- rebuilt
+
 * Wed Apr 19 2023 Dmitry Belyavskiy <dbelyavs@redhat.com> - 1.13.0-1
 - Upgrade to 1.13
   Resolves: rhbz#2122193
